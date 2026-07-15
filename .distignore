@@ -5,5 +5,8 @@
 .wordpress-org
 .wp-env.json
 README.md
+plan.md
+.commandcode
 node_modules
 dist
+FUNDING.yml

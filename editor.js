@@ -22,7 +22,7 @@
 
   wp.blocks.registerBlockVariation("core/embed", {
     name: "livecodes",
-    title: __("LiveCodes", "livecodes-embed"),
+    title: "LiveCodes",
     description: __("Embed a LiveCodes playground.", "livecodes-embed"),
     icon: icon,
     keywords: [
@@ -30,7 +30,7 @@
       __("playground", "livecodes-embed"),
       "livecodes",
     ],
-    patterns: [/^https?:\/\/(?:[a-z0-9-]+\.)?livecodes\.io\/?\S*/i],
+    patterns: [/^https?:\/\/(?:[a-z0-9-]+\.)?livecodes\.io\/?(?:index\.html)?(?:\?[^#]*)?(?:#.*)?$/i],
     attributes: {
       providerNameSlug: "livecodes",
       responsive: true,

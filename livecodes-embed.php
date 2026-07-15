@@ -10,6 +10,7 @@
  * Author URI:        https://livecodes.io
  * License:           MIT
  * License URI:       https://github.com/live-codes/wordpress-livecodes-embed/blob/main/LICENSE
+ * Donate link:       https://ko-fi.com/hatemhosny
  * Text Domain:       livecodes-embed
  */
 

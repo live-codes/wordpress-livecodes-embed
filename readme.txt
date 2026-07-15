@@ -7,6 +7,7 @@ Requires PHP: 7.2
 Stable tag: 1.0.0
 License: MIT
 License URI: https://github.com/live-codes/wordpress-livecodes-embed/blob/main/LICENSE
+Donate link: https://ko-fi.com/hatemhosny
 
 Embed LiveCodes playgrounds in posts and pages by pasting a URL.
 
@@ -26,7 +27,7 @@ Features:
 
 * Works in the block editor (Gutenberg) and the classic editor.
 * No configuration, no settings page, no data stored.
-* Supports versioned/permanent URLs (e.g. `https://v47.livecodes.io/?x=...`).
+* Supports versioned/permanent URLs (e.g. `https://v47.livecodes.io/?x=…`).
 * Filters (`livecodes_embed_url_pattern`, `livecodes_embed_provider_endpoint`) for [self-hosted](https://livecodes.io/docs/features/self-hosting) LiveCodes instances.
 
 == External services ==
@@ -41,7 +42,7 @@ Service provider: LiveCodes — [Terms](https://github.com/live-codes/livecodes/
 
 = Which URLs can be embedded? =
 
-Playground URLs on livecodes.io and its versioned subdomains, including share URLs (`https://livecodes.io/?x=...`). Documentation and blog URLs are intentionally not embedded and remain plain links.
+Playground URLs on livecodes.io and its versioned subdomains, including share URLs (`https://livecodes.io/?x=…`). Documentation and blog URLs are intentionally not embedded and remain plain links.
 
 = How do I customize the embedded playground? =
 
