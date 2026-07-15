@@ -1,0 +1,9 @@
+.git
+.github
+.gitignore
+.distignore
+.wordpress-org
+.wp-env.json
+README.md
+node_modules
+dist
